@@ -513,6 +513,7 @@
       </activation>
       <properties>
         <test.add.opens></test.add.opens>
+        <sonar.organization>m-remi</sonar.organization>
       </properties>
     </profile>
     <profile>
